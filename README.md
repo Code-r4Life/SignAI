@@ -147,6 +147,16 @@ The translator is deployed with the **frontend on Vercel** and the **backend on 
 
 ---
 
+---
+
+## 🧭 Project Journey
+
+We started with INCLUDE and a webcam fingerspelling notebook, then built a GCN–BiLSTM model to learn spatial and temporal patterns in ISL landmarks. Its held-out dataset results looked promising, but webcam performance was inconsistent. That gap became the main turning point in the project.
+
+To understand it, we collected our own webcam examples, revisited landmark normalization and temporal windows, and tested the complete capture-to-prediction path. We then moved the live lexical-sign pipeline to SignNet, a compact temporal CNN and Transformer model documented in the `Real-Time-ISL/` submodule. We kept the earlier GCN–BiLSTM experiments because they explain what we tried and why the live system changed.
+
+Alongside sign recognition, we worked on fingerspelling for letters and digits, custom sign collection and retraining, sentence reconstruction, speech output, and a Chrome extension for video-call chat. For the Phase 2 work, we also explored mixed sign and character input, multilingual output, and an optional silent-speech prototype using lip-reading and EMG experiments. The silent-speech work is experimental and should not be read as a verified end-to-end integration with the main ISL pipeline.
+
 ## 🔬 GCN–BiLSTM vs SignNet: What We Learned
 
 We think the failed approach is as valuable as the working one, so here is what the comparison taught us:
@@ -773,3 +783,4 @@ Interested in accessibility-focused AI, computer vision, or ML-integrated applic
 **Building technology that helps people understand one another.**
 
 </div>
+
