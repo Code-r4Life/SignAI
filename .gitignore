@@ -30,6 +30,7 @@ outputs/*.keras
 *.onnx
 *.pkl
 *.joblib
+*.json
 
 # Training outputs / visualizations
 runs/
